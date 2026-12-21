@@ -70,6 +70,11 @@ covered step by step in `CONNECT.md`.
 
 ## What's new
 
+**3.9.1**
+- The **Update** button on the home screen no longer shows when there's no update.
+- Updates now clean out files a new version no longer uses, and rolling back (`clipbot update --rollback`) fully
+  restores the previous version.
+
 **3.9.0**
 - **Learn from clips that did well.** A new **Study** page: paste links to clips that did well, yours or anyone's
   in your niche (TikTok, Shorts, Reels, Twitch, Kick, X), or upload files. Clipbot learns their length, pace,
