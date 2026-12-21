@@ -70,6 +70,34 @@ covered step by step in `CONNECT.md`.
 
 ## What's new
 
+**3.9.0**
+- **Learn from clips that did well.** A new **Study** page: paste links to clips that did well, yours or anyone's
+  in your niche (TikTok, Shorts, Reels, Twitch, Kick, X), or upload files. Clipbot learns their length, pace,
+  openings and moment types, with clips that got more views counting more, and looks for moments like them in
+  your videos. With your own AI connected it also writes why each clip works and a short playbook.
+- **Send clips from your browser.** Drag the "Study in Clipbot" button to your bookmarks bar, then click it on any
+  clip page.
+
+**3.8.1**
+- **Faster on Windows graphics cards.** Setup and updates add GPU support for NVIDIA, AMD and Intel cards.
+  Clipbot only uses the GPU after checking it's faster and gives the same result, and stays on the CPU otherwise.
+
+**3.8.0**
+- **Remove music (optional).** In the Audio tab, or type "remove the music": the voice stays, background music
+  comes out, so posts are less likely to be claimed or muted. Game sound effects mostly go too.
+- **Uses your graphics card when it really helps** (Mac and NVIDIA), checked per AI model.
+- **Sharper clips from 720p streams:** light sharpening when a small crop is stretched to fill the frame.
+  1080p sources look exactly as before.
+- **A simpler home screen:** one clear box, the extra tools under "More tools", names under the sidebar icons.
+
+**3.7.0**
+- **AI background-noise removal (optional).** Audio tab → Background noise: *Reduce noise* quiets keyboards, fans
+  and echo; *Voice only* keeps just the voice. Or type "remove the background noise".
+
+**3.3 – 3.6**
+- A bolder look, combine clips (and other videos) into one, brand-safety heads-up before posting, a calmer first
+  run, search and filters in All clips, clearer framing controls, and many smaller fixes.
+
 **3.2.0**
 - **A cleaner Home.** Paste a link and press Get clips, or pick Cut it myself, YouTube video or Live clipper from the
   tabs. Your recent projects show as a grid with a picture, where they came from, how many clips they have and live

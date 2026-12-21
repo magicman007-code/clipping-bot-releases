@@ -1,6 +1,6 @@
 {
-  "version": "3.6.0",
+  "version": "3.9.0",
   "zip": "https://github.com/magicman007-code/clipping-bot-releases/raw/main/clipbot-beta.zip",
-  "sha256": "674d4d33fcaddbed5c1aff7e8c0e91945e52dc1eb49d5231153c611472e5eb2c",
-  "notes": "A bolder, richer look: the app moves off flat black onto a warm graphite base with a bit of depth on cards, slightly bigger/tighter headlines, and steppers + cards unified to the same coral as Live and Render. Clips and renders are unchanged."
+  "sha256": "5c6e1361949236e8d4a9d0defb14523f2457f9784e308d6e1dfa3f2031a00392",
+  "notes": "Learn from clips that did well (new Study page: paste links, upload, or send from your browser), optional AI background-noise and music removal, faster on your graphics card (now on Windows too), sharper clips from 720p streams, and a simpler home screen."
 }
