@@ -68,7 +68,64 @@ covered step by step in `CONNECT.md`.
 - You're responsible for the footage, people and content you clip and post: you need the rights or permission to use
   them. The full terms are in `TERMS.md` and are shown on first launch.
 
+## Posting to Instagram, X and TikTok
+Clipbot posts with **your own** developer apps, so nothing goes through anyone else. Set each one up once in
+**Settings → Posting** (switch the editor to **Pro** to see it). Then post from a clip's **Export** tab, use
+**Schedule posts…**, or turn on **Auto-post**.
+
+### Instagram (Reels, about 10 minutes)
+1. **Make Instagram professional and link a Page.** Instagram app → Settings → Account type and tools → Switch to
+   professional account (Business or Creator). Link it to a Facebook Page you manage (Facebook Page → Settings →
+   Linked accounts → Instagram). Make a Page first if you don't have one.
+2. **Make a Meta app.** developers.facebook.com → **Create App** → use case **Other** → type **Business**. Add the
+   product **Facebook Login for Business**.
+3. **Get a token.** Open the **Graph API Explorer** (developers.facebook.com/tools/explorer), pick your app, press
+   **Generate Access Token**, tick `instagram_basic`, `instagram_content_publish`, `pages_show_list` and
+   `pages_read_engagement` (plus `business_management` if your Page is in a business portfolio), allow it for your
+   Page and Instagram, and copy the token (starts with `EAA`). To keep it working, paste it into the **Access Token
+   Debugger** (developers.facebook.com/tools/debug/accesstoken), press **Extend Access Token**, and use the extended
+   one: the Page token Clipbot gets from it doesn't expire.
+4. **In Clipbot:** Settings → Posting → **Instagram posting**: paste the token → **Find my accounts** → pick yours →
+   **Use this account**.
+
+Your app can stay in development mode for your own account (no app review). Reels must be 3 s to 15 min. Instagram
+allows 100 API posts per 24 hours.
+
+### X
+1. **developer.x.com**: sign in with the account you post from and sign up for API access (X bills per post).
+2. Your **Project → App → Settings → User authentication settings → Set up**: permissions **Read and write**, type
+   **Web App, Automated App or Bot**, Callback URL `http://127.0.0.1`, any Website URL. Save.
+3. **Keys and tokens:** copy the **API Key** and **API Key Secret**, then **Generate** the **Access Token and Secret**
+   (press **Regenerate** if you made them before switching to Read and write).
+4. **In Clipbot:** Settings → **X**: paste the four values → **Save**.
+
+### TikTok
+1. **developers.tiktok.com** → Manage apps → **Connect an app** → platform **Desktop**.
+2. Add **Login Kit** and **Content Posting API** (turn on **Direct Post**).
+3. Under Login Kit add the redirect URI `http://127.0.0.1:*/oauth/tiktok/`.
+4. Add the scopes `user.info.basic`, `video.upload`, `video.publish`, `video.list`, and add your TikTok account as a
+   Sandbox target user.
+5. **In Clipbot:** Settings → Posting → TikTok: paste the **Client key** and **Client secret** → Save → **Connect TikTok**.
+
+Auto-post sends TikTok clips as **drafts**: open TikTok, tap the notification, add a sound and post. (TikTok makes
+creators confirm each public post. Direct posts are "Only me" until TikTok reviews your app.)
+
+### Auto-post
+Settings → Posting → **Auto-post**: tick it, pick where to post (only connected platforms can be ticked), how many
+clips per stream, posts a day and times, and the minimum score. Leave **Let me approve each post first** on to review
+picks in Results → Scheduled (Approve / Approve all), or untick it for fully automatic posting. Clipbot posts while
+it's open; YouTube publishes on its own even when your computer is off.
+
 ## What's new
+
+**3.10.0**
+- **Post Reels to Instagram straight from Clipbot**, post to **X**, and send **TikTok** drafts, all with your own
+  developer apps. Setup steps are below and linked in Settings → Posting.
+- **Auto-post:** turn it on in Settings → Posting and the best clips from every stream get put on your posting schedule
+  by themselves. Pick where, how many per stream, posts a day and times. Clips that failed a check (render problems,
+  campaign rules, music that could get claimed) are never auto-posted. "Let me approve each post first" is on by
+  default: picks wait in Results → Scheduled until you press Approve.
+- Instagram and X are now in Schedule posts…, and scheduled posts get their views tracked automatically.
 
 **3.9.1**
 - The **Update** button on the home screen no longer shows when there's no update.
